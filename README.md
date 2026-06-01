@@ -74,7 +74,6 @@ src/
 ## ⚡ API Endpoint Reference
 
 ### 🔐 Authentication
-- `POST /api/auth/register` : Add new user (Bypassed if 0 users in DB to allow initial Admin creation).
 - `POST /api/auth/login` : Direct REST credentials check.
 - `POST /api/auth/logout` : REST callback termination.
 - NextAuth handles standard login/logout natively through `/api/auth/[...nextauth]`.
@@ -127,11 +126,6 @@ NEXTAUTH_URL=http://localhost:3000
 3. Click the **"Seed Sample Database"** button on the login screen to automatically clear and populate the database.
 4. Log in using the seeded test accounts:
 
-#### Seed Credentials
-- **Admin**: `admin@example.com` | Password: `password123`
-- **Employee 1**: `john@example.com` | Password: `password123`
-- **Employee 2**: `jane@example.com` | Password: `password123`
-- **Employee 3**: `robert@example.com` | Password: `password123`
 
 ---
 

@@ -67,7 +67,6 @@ export default function LoginPage() {
       const res = await axios.post('/api/seed');
       if (res.data.success) {
         toast('Database seeded successfully!', 'success');
-        toast('Seed Admin: admin@example.com / password123', 'info');
       }
     } catch (err: any) {
       toast(err.response?.data?.error || 'Failed to seed database', 'error');
@@ -144,7 +143,7 @@ export default function LoginPage() {
           </form>
 
           {/* Quick Setup Bypass Seeding */}
-          <div className="mt-8 pt-6 border-t border-slate-800 flex flex-col items-center gap-3">
+          {/* <div className="mt-8 pt-6 border-t border-slate-800 flex flex-col items-center gap-3">
             <p className="text-xs text-gray-500 text-center">
               New deployment? Click below to seed the database with sample Admin and Employees.
             </p>
@@ -158,7 +157,7 @@ export default function LoginPage() {
             >
               Seed Sample Database
             </Button>
-          </div>
+          </div> */}
         </div>
       </div>
     </main>
